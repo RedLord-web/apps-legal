@@ -261,3 +261,4 @@ h1 {
 .lang-nav a { color: var(--info); text-decoration: none; }
 .lang-nav a:hover { text-decoration: underline; }
 .lang-nav strong { color: var(--text); }
+.app-home { margin: 18px 0 0; font-size: 14.5px; } .app-home a { color: var(--info); }
